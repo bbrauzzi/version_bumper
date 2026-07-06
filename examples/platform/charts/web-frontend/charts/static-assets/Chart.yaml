@@ -1,0 +1,7 @@
+# Static asset bundle (nested subchart of web-frontend)
+apiVersion: v2
+name: static-assets
+description: CDN-backed static assets
+type: application
+version: 0.3.0
+appVersion: "0.3.0"

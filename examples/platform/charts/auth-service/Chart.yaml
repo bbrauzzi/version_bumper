@@ -1,0 +1,11 @@
+# Authentication & authorization service
+apiVersion: v2
+name: auth-service
+description: Issues and validates tokens
+type: application
+version: 1.1.0
+appVersion: "3.2.1"
+dependencies:
+  - name: redis                # third-party — must NOT be touched
+    version: 19.6.4
+    repository: https://charts.bitnami.com/bitnami

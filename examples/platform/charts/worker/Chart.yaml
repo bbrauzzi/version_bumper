@@ -1,0 +1,7 @@
+# Background job worker
+apiVersion: v2
+name: worker
+description: Async task processor
+type: application
+version: 0.9.3
+appVersion: "0.9.3"

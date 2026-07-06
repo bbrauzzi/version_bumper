@@ -1,0 +1,7 @@
+# API gateway — routes external traffic to internal services
+apiVersion: v2
+name: api-gateway
+description: Edge gateway / reverse proxy
+type: application
+version: 0.5.2
+appVersion: "1.27.0"

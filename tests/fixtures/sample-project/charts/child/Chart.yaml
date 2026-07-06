@@ -1,0 +1,6 @@
+# Child subchart
+apiVersion: v2
+name: child
+description: A nested subchart
+version: 0.1.0
+appVersion: "1.0.0"

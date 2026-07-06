@@ -1,0 +1,26 @@
+# Platform umbrella chart — aggregates all in-house services
+apiVersion: v2
+name: platform
+description: Umbrella chart for the demo platform
+type: application
+version: 1.4.0          # umbrella chart version
+appVersion: "2025.6.0"
+dependencies:
+  - name: api-gateway          # local subchart
+    version: 0.5.2
+    repository: file://charts/api-gateway
+  - name: auth-service         # local subchart
+    version: 1.1.0
+    repository: file://charts/auth-service
+  - name: worker               # local subchart
+    version: 0.9.3
+    repository: file://charts/worker
+  - name: web-frontend         # local subchart
+    version: 2.0.1
+    repository: file://charts/web-frontend
+  - name: postgresql           # third-party — must NOT be touched
+    version: 15.5.0
+    repository: https://charts.bitnami.com/bitnami
+  - name: redis                # third-party — must NOT be touched
+    version: 19.6.4
+    repository: https://charts.bitnami.com/bitnami

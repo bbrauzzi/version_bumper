@@ -1,0 +1,13 @@
+# Parent umbrella chart
+apiVersion: v2
+name: parent
+description: An umbrella chart for testing
+version: 1.2.3       # chart version (keep this comment)
+appVersion: "4.5.6"
+dependencies:
+  - name: child            # local subchart, vendored under charts/
+    version: 0.1.0
+    repository: file://../charts/child
+  - name: redis            # third-party dependency, must NOT be touched
+    version: 17.0.0
+    repository: https://charts.bitnami.com/bitnami

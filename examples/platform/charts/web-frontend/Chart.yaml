@@ -1,0 +1,7 @@
+# Web frontend (SPA served via nginx)
+apiVersion: v2
+name: web-frontend
+description: Single-page application frontend
+type: application
+version: 2.0.1
+appVersion: "2.0.1"

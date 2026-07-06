@@ -1,0 +1,6 @@
+# Shared library chart (bottom of the dependency chain)
+apiVersion: v2
+name: lib
+description: Common templates
+type: library
+version: 1.0.0
